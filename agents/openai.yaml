@@ -1,0 +1,4 @@
+interface:
+  display_name: "知识问答骨架重构"
+  short_description: "将整块确定知识逆向编译为一二三阶问题骨架与条件化问答体系"
+  default_prompt: "用五步法把以下整块知识重构为问题骨架驱动的问答学习体系："
